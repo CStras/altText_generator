@@ -21,7 +21,7 @@ def generate_alt_text(image_bytes):
             {
                 "role": "user",
                 "content": [
-                    {"type": "text", "text": "Please generate descriptive alt text for this image."},
+                    {"type": "text", "text": "Please generate descriptive alt text for this image under 350 characters."},
                     {"type": "image_url", "image_url": {"url": image_url}},
                 ],
             }
@@ -138,14 +138,7 @@ def process_docx(input_path, output_path):
     document.save(output_path)
     print(f"Saved updated DOCX to {output_path}")
 
-
-# ------------------------------
-# Main Example
-# ------------------------------
-
 if __name__ == "__main__":
-    # Process PPTX
-    process_pptx("Presentation.pptx", "output4.pptx")
+    process_pptx("Presentation.pptx", "output5.pptx") 
 
-    # Process DOCX
-    # process_docx("input.docx", "output.docx")
+    process_docx("example doc.docx", "output4.docx")
